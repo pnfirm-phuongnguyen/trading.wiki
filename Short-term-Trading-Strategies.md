@@ -28,7 +28,23 @@ because cryptocurrencies are traded internationally without borders, one way you
 
 cryptocurrency trading sessions based on international time zones 
 
-sydney market open 
+sydney market open trading day 5pm est to next day 2am est 
+
+tokyo market open trading day 7pm est to next day 4am est
+
+london market open 3am est to 12pm est 
+
+new york market open 8am est to 5pm est 
+
+john wiley & sons , inc 
+
+
+some sessions may provide better trading opportunities if the cryptocurrency you're planning to trade has higher volume or volatility in that time frame  
+
+know  that day trading cryptos is different from day trading other assets 
+ 
+when day trading traditional financial assets such as stocks or forex, you can follow already established  fundamentals market-movers such as a company's upcoming earnings report or a country's interest rate decision. The cryptocurrency market, for the most part, does not have a developed risk-event calendar. That's why conducting fundamental analysis ( see chapter 4 of this mini book) to develop a day-trading strategy is way hareder for cryptos. 
+
 
 
 
