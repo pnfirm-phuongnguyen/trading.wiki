@@ -46,6 +46,44 @@ know  that day trading cryptos is different from day trading other assets
 when day trading traditional financial assets such as stocks or forex, you can follow already established  fundamentals market-movers such as a company's upcoming earnings report or a country's interest rate decision. The cryptocurrency market, for the most part, does not have a developed risk-event calendar. That's why conducting fundamental analysis ( see chapter 4 of this mini book) to develop a day-trading strategy is way hareder for cryptos. 
 
 
+set a time aside 
+
+depending on your personal schedule, you may want to consider scheduling a specific time of the day to focus on your trades. The idea of being able to trade around the clock is pretty cool in theory. You can just get on your trading app during a sleepless night and start trading. But this flexibility can backfire when you start losing sleep over it. Remaining alert during day trading or night trading for that matter, is very important because you need to develop strategies, identify trading opportunities and manage your risk multiple times throughout the trading session. For many people, having 
+ a concrete disciplined plan pay off. 
+
+Start small 
+
+Day trading involves a lot of risk. So until you get the hang of it, start with a small amount and gradually increase your capital as you gain experience. Some brokers even let you start trading with a minimum of $50. 
+
+
+If you start trading small, make sure that you aren't using margin or leverage to increase your trading power. Leverage is one of those incredibly risky tools that's projected as an opportunity. It lets you manage a bigger account with a small initial investment by borrowing the rest from your broker. If 
+you're trying to test the waters by starting small, using leverage will defeat that purpose.
+
+Don't take on too much risk 
+
+According to Investopedia, most successful day trader don't stake too much of their account, 2 percent of it, max- with each trade. If you have $10,000 trading account and willing to risk 1 percent of your capital on each trade, your maximum loss per trade is $100 (0.01 *10,000). So you must make sure you have that money set aside for potential losses, and that you are not taking more risk than you can afford. 
+
+Secure your crypto wallet 
+
+One major challenge with day trading cryptocurrencies is securing your crypto wallet. The least secure cryptocurrency wallets are online wallets, see Book1, chapter 3 for more about crypto wallets. Because you're going to need your capital handy throughout the trading day, you may have no choice but to leave your assets on your exchange 's online wallet, which can expose you to the risk of hacking. 
+
+One way to enhance your security here is to not actually buy and sell cryptocurrencies but rather to speculate the price action and crypto market movements by using brokers who facilitate such services, as discussed in Chapter 3 of this minibook. 
+
+Stay away from scalping 
+
+some individual traders choose scalping, which is the shortest-term  trading strategy. It basically means jumping in and out of trades frequently, sometimes in a matter of seconds. If you are paying commission for every trade, not only are you exposing yourself to a ton of market risk when scalping , but you can also get burned out by the fees before you make any profit. Individual traders rarely make any profit scalping. Now, if you are part of an enterprise that has access to discount commission fees and huge trading accounts, the story may be different. 
+
+profiting within days 
+
+if you want to trade short term but don't want to stick to your computer all the time, this time frame may be the right one for you.  In traditional trading, traders who hold their positions overnight are categorized as " swing traders". The most common trading strategy for swing traders is " range trading", where instead of ridging up a trend, you look for a crypto whose price has been bouncing up and down within two prices. The idea is to buy at the bottom of the range and sell at the top, as shown in Figure 11-2. If you are using a broker who facilitates short-selling service, you can also go in the other direction. 
+
+of course, in real life the ranges are not as neat and pretty as in the example shown in Figure 11-2. To identify a range, you must be proficient in technical analysis. A number of technical chart patterns (see chapter 10 of this minibook ) and indicators can help you identify a range. For more on technical analysis, check out the trading courses at https://learn.investdiva.com/services. 
+
+
+if you choose swing trading, rather than day trading, one downside is that you may not be able to get an optimized tax rate that's created for day traders in some countries. In fact, swing trading is in the gray area for taxation because if you hold your positions for more than a year (long-term investing) see   chapter 12 of this minibook. You also get an optimized tax rate. For more on tax optimizations, flip to chapter 15 of this minibook.
+
+if you are trading the cryptocurrency market movements without actually buying them, make sure that you aren't paying on a ton of commission fees for holding your positions overnight. Consult with your broker before developing your swing trading strategy. or check out 
+
 
 
 
